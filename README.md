@@ -119,3 +119,6 @@ Include `Authorization: Bearer <access_token>` in the headers for all endpoints 
 
 ### 7. PostgreSQL Database Records (pgAdmin 4)
 ![PostgreSQL Database](screenshots/07_postgres_db.jpeg)
+
+### 7. PostgreSQL Database Records (pgAdmin 4)
+![PostgreSQL Database](screenshots/07_postgres_db.jpeg)
