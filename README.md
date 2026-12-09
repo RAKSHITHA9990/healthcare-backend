@@ -14,6 +14,7 @@ healthcare-backend/
 ├── config/          # Project settings, database config, JWT settings, root URLs
 ├── accounts/        # Custom email-based User model, registration & JWT login APIs
 ├── healthcare/      # Patient, Doctor, and Patient-Doctor mapping models, views & tests
+├── screenshots/     # Thunder Client API verification screenshots
 ├── .env.example     # Environment variable template
 ├── manage.py
 └── requirements.txt
@@ -93,3 +94,25 @@ Include `Authorization: Bearer <access_token>` in the headers for all endpoints 
 | `GET` | `/api/mappings/` | Retrieve all patient-doctor mappings | Yes |
 | `GET` | `/api/mappings/<patient_id>/` | Retrieve all doctors assigned to a specific patient | Yes |
 | `DELETE` | `/api/mappings/<id>/` | Remove a doctor from a patient by mapping ID | Yes |
+
+---
+
+## API Testing Verification (Thunder Client)
+
+### 1. User Registration (`POST /api/auth/register/`)
+![User Registration](screenshots/01_register.jpeg)
+
+### 2. JWT Login (`POST /api/auth/login/`)
+![JWT Login](screenshots/02_jwt_login.png)
+
+### 3. Create Patient (`POST /api/patients/`)
+![Create Patient](screenshots/03_create_patient.png)
+
+### 4. Create Doctor (`POST /api/doctors/`)
+![Create Doctor](screenshots/04_doctor.png)
+
+### 5. Assign Doctor to Patient (`POST /api/mappings/`)
+![Assign Doctor to Patient](screenshots/05_patient_doctor_mapping.png)
+
+### 6. Get Assigned Doctors for a Patient (`GET /api/mappings/1/`)
+![Get Patient Mappings](screenshots/06_patient_doctor_mapping.png)
