@@ -117,8 +117,3 @@ Include `Authorization: Bearer <access_token>` in the headers for all endpoints 
 ### 6. Get Assigned Doctors for a Patient (`GET /api/mappings/1/`)
 ![Get Patient Mappings](screenshots/06_patient_doctor_mapping.png)
 
-### 7. PostgreSQL Database Records (pgAdmin 4)
-![PostgreSQL Database](screenshots/07_postgres_db.jpeg)
-
-### 7. PostgreSQL Database Records (pgAdmin 4)
-![PostgreSQL Database](screenshots/07_postgres_db.jpeg)
